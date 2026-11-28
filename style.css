@@ -1,0 +1,61 @@
+/* 星空日記的網站（docs/dev/launch-checklist.md）：跟 App 一樣是夜空的顏色，黑底、月光白的字。不載入外面的字型、不追蹤。 */
+:root {
+  --night: #040404;
+  --ink: #eeebe4;
+  --soft: rgba(238, 235, 228, 0.62);
+  --faint: rgba(238, 235, 228, 0.16);
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--night); }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: radial-gradient(ellipse at 70% -10%, #1b1b1a 0%, var(--night) 60%) fixed;
+  font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 32px 22px 64px; }
+
+header.top { display: flex; align-items: center; gap: 12px; margin-bottom: 36px; }
+header.top img { width: 40px; height: 40px; border-radius: 10px; }
+header.top a { color: var(--ink); text-decoration: none; font-weight: 700; letter-spacing: 0.06em; }
+
+h1 { font-size: 30px; line-height: 1.35; margin: 0 0 8px; letter-spacing: 0.04em; }
+h2 { font-size: 20px; margin: 40px 0 8px; letter-spacing: 0.04em; }
+h3 { font-size: 17px; margin: 26px 0 4px; }
+p, li { color: var(--ink); }
+.soft { color: var(--soft); }
+.small { font-size: 14px; }
+a { color: var(--ink); text-underline-offset: 3px; }
+ul { padding-left: 1.2em; }
+li { margin: 4px 0; }
+
+.hero { text-align: center; padding: 28px 0 12px; }
+.hero img { width: 148px; height: 148px; border-radius: 34px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6); }
+.hero h1 { margin-top: 22px; font-size: 36px; }
+.hero .tag { font-size: 19px; color: var(--soft); margin: 4px 0 18px; }
+.badge {
+  display: inline-block;
+  padding: 9px 18px;
+  border: 1px solid var(--faint);
+  border-radius: 999px;
+  color: var(--soft);
+  font-size: 15px;
+}
+
+.cards { display: grid; gap: 14px; margin-top: 36px; }
+.card { border: 1px solid var(--faint); border-radius: 14px; padding: 16px 18px; background: rgba(238, 235, 228, 0.03); }
+.card h3 { margin: 0 0 4px; }
+.card p { margin: 0; color: var(--soft); }
+
+.summary { border-left: 2px solid var(--faint); padding: 2px 0 2px 16px; margin: 20px 0; }
+
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--faint); font-size: 14px; color: var(--soft); }
+footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 8px; }
+footer a { color: var(--soft); }
