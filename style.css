@@ -40,14 +40,10 @@ li { margin: 4px 0; }
 .hero img { width: 148px; height: 148px; border-radius: 34px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6); }
 .hero h1 { margin-top: 22px; font-size: 36px; }
 .hero .tag { font-size: 19px; color: var(--soft); margin: 4px 0 18px; }
-.badge {
-  display: inline-block;
-  padding: 9px 18px;
-  border: 1px solid var(--faint);
-  border-radius: 999px;
-  color: var(--soft);
-  font-size: 15px;
-}
+/* App Store 的下載徽章（Apple 給的原圖，不改顏色、不加框；高度 40 以上，旁邊留空） */
+.hero .store { display: inline-block; padding: 6px; }
+.hero .store img { width: auto; height: 54px; border-radius: 0; box-shadow: none; }
+.hero .note { font-size: 14px; color: var(--soft); margin: 8px 0 0; }
 
 .cards { display: grid; gap: 14px; margin-top: 36px; }
 .card { border: 1px solid var(--faint); border-radius: 14px; padding: 16px 18px; background: rgba(238, 235, 228, 0.03); }
