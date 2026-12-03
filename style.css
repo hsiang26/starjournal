@@ -45,6 +45,14 @@ li { margin: 4px 0; }
 .hero .store img { width: auto; height: 54px; border-radius: 0; box-shadow: none; }
 .hero .note { font-size: 14px; color: var(--soft); margin: 8px 0 0; }
 
+/* 商店的截圖（2026-12-03 你選的 1、2、5、7，沒有你拍的照片）：手機上左右滑，寬的畫面一排四張 */
+.shots { display: flex; gap: 12px; margin: 32px -22px 0; padding: 0 22px 8px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+.shots img { flex: 0 0 auto; width: 62vw; max-width: 260px; height: auto; border-radius: 18px; border: 1px solid var(--faint); scroll-snap-align: center; }
+@media (min-width: 720px) {
+  .shots { margin: 32px 0 0; padding: 0; overflow: visible; }
+  .shots img { flex: 1 1 0; width: 0; min-width: 0; max-width: none; }
+}
+
 .cards { display: grid; gap: 14px; margin-top: 36px; }
 .card { border: 1px solid var(--faint); border-radius: 14px; padding: 16px 18px; background: rgba(238, 235, 228, 0.03); }
 .card h3 { margin: 0 0 4px; }
